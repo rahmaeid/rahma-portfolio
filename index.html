@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090914">
-<meta name="description" content="Rahma Abdelkhalek Eid — Junior Data Analyst portfolio. SQL, Power BI, Excel and Python.">
-<title>Rahma Abdelkhalek Eid | Data Analyst Portfolio</title>
+<meta name="theme-color" content="#111110">
+<meta name="description" content="Rahma Abdelkhalek Eid — Data Analyst | Business Intelligence portfolio. Microsoft Certified Power BI Data Analyst (PL-300) skilled in SQL, Power BI, Python, and Excel.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%23111110'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='28' fill='%23c5a77e'%3ERE.%3C/text%3E%3C/svg%3E">
+<title>Rahma Abdelkhalek Eid | Data Analyst &amp; Business Intelligence</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -123,6 +124,9 @@ main{overflow:hidden}
 .btn.primary:hover{background:#ddc6a4;transform:translateY(-2px)}
 .btn.secondary{border:1px solid rgba(215,196,168,.3);color:#e6ded3;background:transparent}
 .btn.secondary:hover{border-color:#c5a77e;background:rgba(197,167,126,.07)}
+.hero-links{display:flex;gap:22px;align-items:center;margin-top:20px;flex-wrap:wrap}
+.hero-links a{font-size:.78rem;letter-spacing:.06em;color:#bdb4a8;border-bottom:1px solid rgba(197,167,126,.28);padding-bottom:3px;transition:color .2s,border-color .2s}
+.hero-links a:hover{color:#f2eee8;border-color:#c5a77e}
 .hero-visual{min-height:600px;perspective:none}
 .orb,.orbit{display:none}
 .profile-card{width:min(440px,94%);padding:0;background:transparent;border:0;box-shadow:none;transform:none;animation:none}
@@ -130,33 +134,58 @@ main{overflow:hidden}
 .avatar{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center 18%;border:1px solid rgba(215,196,168,.22);border-radius:2px;box-shadow:0 28px 70px rgba(0,0,0,.45);filter:none}
 .profile-card h3{font-family:Georgia,serif;font-weight:400;letter-spacing:.02em}
 .stats{gap:1px;background:rgba(215,196,168,.12);border:1px solid rgba(215,196,168,.12)}
-.stat{background:#191817;border:0;border-radius:0;padding:20px 14px}
-.stat strong{color:#d1b58f;font-family:Georgia,serif;font-weight:400}
-.stat span{color:#a99f94;text-transform:uppercase;letter-spacing:.1em;font-size:.62rem}
+.about-stats{margin-top:34px;max-width:780px}
+.stat{background:#191817;border:0;border-radius:0;padding:22px 16px}
+.stat strong{color:#d1b58f;font-family:Georgia,serif;font-weight:400;font-size:1.55rem}
+.stat span{color:#a99f94;text-transform:uppercase;letter-spacing:.1em;font-size:.63rem;display:block;margin-top:6px}
 .marquee{background:#171615;border-block:1px solid rgba(215,196,168,.12)}
 .marquee span{color:#b8aa98;letter-spacing:.16em;text-transform:uppercase;font-size:.72rem}
 .marquee span:before{color:#c5a77e}
-.skill-group,.edu-card,.job,.project,.contact-card{background:#191817;border:1px solid rgba(215,196,168,.14);border-radius:3px;box-shadow:none}
+.skill-group,.edu-card,.job,.project,.contact-card,.credential-banner{background:#191817;border:1px solid rgba(215,196,168,.14);border-radius:3px;box-shadow:none}
+.skills-grid{grid-template-columns:repeat(3,1fr);gap:18px}
 .skill-group{padding:26px}
-.skill-group h3,.job h3,.project h3,.edu-card h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.015em;color:#eee7dd}
-.skill-track{background:#332f2a}
-.skill-fill{background:linear-gradient(90deg,#9d8060,#d2b58d)}
+.skill-group h3,.job h3,.project h3,.edu-card h3,.credential-banner h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.015em;color:#eee7dd}
+.skill-rule{height:1px;background:rgba(197,167,126,.32);margin:0 0 18px;border:0}
 .chip,.cert,.lang{background:rgba(197,167,126,.055);border:1px solid rgba(215,196,168,.16);color:#d6cabc;border-radius:2px}
-.chip:hover{background:rgba(197,167,126,.12);border-color:#c5a77e;color:#f4eee5}
+.chip:hover{background:rgba(197,167,126,.12);border-color:#c5a77e;color:#f4eee5;transform:translateY(-2px)}
 .timeline:before{background:rgba(197,167,126,.38)}
 .job:before{background:#c5a77e;box-shadow:0 0 0 4px #111110}
 .job{padding:28px 30px}
-.job:hover,.project:hover,.contact-card:hover{border-color:rgba(197,167,126,.42);transform:translateY(-3px);box-shadow:0 18px 38px rgba(0,0,0,.2)}
+.job:hover,.project:hover,.contact-card:hover,.credential-banner:hover{border-color:rgba(197,167,126,.42);transform:translateY(-3px);box-shadow:0 18px 38px rgba(0,0,0,.2)}
 .company,.date{color:#c5a77e}
 .job ul,.project p,.edu-card p{color:#aaa198;line-height:1.8}
-.projects .project{padding:28px;background:#191817;border:1px solid rgba(215,196,168,.14);border-radius:3px}
+.project-featured{margin-top:38px;display:grid;grid-template-columns:1.12fr .88fr;gap:0;padding:0;overflow:hidden}
+.project-media{display:flex;align-items:center;justify-content:center;position:relative;background:#141312;border-right:1px solid rgba(215,196,168,.12);overflow:hidden;padding:12px}
+.project-media img{display:block;width:100%;height:auto;object-fit:contain;border-radius:2px;transition:transform .45s ease}
+.project-featured:hover .project-media img{transform:scale(1.02)}
+.project-featured-body{padding:32px;display:flex;flex-direction:column;justify-content:center}
+.project-kicker{font-size:.66rem;text-transform:uppercase;letter-spacing:.18em;color:#c5a77e;margin-bottom:10px;display:block}
+.project-featured h3{font-size:1.45rem;margin:0 0 12px;line-height:1.25}
+.project-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(215,196,168,.12);border:1px solid rgba(215,196,168,.12);margin:16px 0 18px}
+.project-metric{background:#141312;padding:12px 10px;text-align:center}
+.project-metric strong{display:block;color:#d7c4a8;font-family:Georgia,serif;font-size:1.12rem;font-weight:400}
+.project-metric span{font-size:.62rem;color:#a99f94;text-transform:uppercase;letter-spacing:.08em}
+.project-link{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:.72rem;text-transform:uppercase;letter-spacing:.11em;color:#d7c4a8;border-bottom:1px solid rgba(197,167,126,.45);padding-bottom:3px;align-self:flex-start}
+.project-link:hover{color:#f2eee8;border-color:#f2eee8}
+.projects-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.projects .project,.projects-2 .project{padding:28px;background:#191817;border:1px solid rgba(215,196,168,.14);border-radius:3px;display:flex;flex-direction:column}
+.project .chips{margin-top:auto}
 .project:before{background:#c5a77e}
-.project .emoji{filter:saturate(.55)}
+.project .emoji{filter:saturate(.55);font-size:1.45rem}
 .project .chip{font-size:.65rem}
+.credential-banner{margin-top:34px;padding:30px 32px;display:flex;justify-content:space-between;align-items:center;gap:26px;border-color:rgba(197,167,126,.36);background:linear-gradient(120deg,#1b1916 0%,#191817 100%);transition:all .25s ease}
+.credential-banner h3{font-size:1.38rem;margin:6px 0 8px}
+.credential-banner p{color:#b7afa5;font-size:.86rem;line-height:1.7;margin:0}
+.credential-meta{text-align:right;flex-shrink:0}
+.credential-badge{display:inline-block;padding:8px 14px;border:1px solid rgba(197,167,126,.45);background:rgba(197,167,126,.09);color:#e7d8c1;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;border-radius:2px}
+.credential-id{display:block;margin-top:10px;font-size:.74rem;color:#c5a77e;letter-spacing:.06em;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.subhead{font-family:Georgia,serif;font-weight:400;font-size:1.15rem;color:#eee7dd;margin:34px 0 14px;letter-spacing:-.01em}
+.edu-grid{margin-top:18px}
 .edu-card{padding:28px}
 .edu-card .year{color:#c5a77e}
 .cert-list{gap:10px}
-.cert{padding:12px 15px}
+.cert{padding:13px 16px;line-height:1.55}
 .lang{padding:12px 16px}
 .contact-card{padding:22px}
 .contact-card small{color:#a99f94}
@@ -171,19 +200,34 @@ a:hover{color:#dfc6a3}
 ::-webkit-scrollbar-track{background:#111110}
 ::-webkit-scrollbar-thumb{background:#695742;border-radius:2px}
 ::selection{background:rgba(197,167,126,.35);color:#fff}
+@media(max-width:960px){
+ .skills-grid{grid-template-columns:repeat(2,1fr)}
+ .project-featured{grid-template-columns:1fr}
+ .project-media{border-right:0;border-bottom:1px solid rgba(215,196,168,.12);aspect-ratio:16/9}
+ .credential-banner{flex-direction:column;align-items:flex-start}
+ .credential-meta{text-align:left}
+}
 @media(max-width:850px){
  .wrap{width:min(100% - 40px,680px)}
  .hero{padding-top:76px;gap:28px}
+ .hero-links{justify-content:center}
  .hero-visual{min-height:auto;padding:18px 0}
  .profile-card{width:min(420px,90%)}
+ .projects-2,.projects{grid-template-columns:1fr}
  .section{padding-top:82px;padding-bottom:82px}
 }
 @media(max-width:600px){
  .wrap{width:calc(100% - 36px)}
+ .navlinks{background:#111110}
  .hero h1{font-size:clamp(3.25rem,15vw,5rem)}
  .hero-visual{min-height:0}
  .profile-card{width:min(100%,390px)}
  .avatar{aspect-ratio:4/5;object-position:center 16%}
+ .skills-grid,.about-stats{grid-template-columns:1fr}
+ .project-media{padding:0}
+ .project-featured-body{padding:24px}
+ .project-metrics{grid-template-columns:repeat(3,1fr)}
+ .credential-banner{padding:24px}
  .section{padding-top:72px;padding-bottom:72px}
  .job{padding:22px}
 }
@@ -196,78 +240,121 @@ a:hover{color:#dfc6a3}
 <body>
 <div class="loader" id="loader"><div class="loader-inner"><div class="loader-mark">RE.</div><div style="color:#a69b8d;font-size:.72rem;letter-spacing:.24em;margin-top:8px">PORTFOLIO LOADING</div><div class="loader-line"></div></div></div>
 <canvas id="particles"></canvas><div class="noise"></div><div class="cursor-dot" id="dot"></div><div class="cursor-ring" id="ring"></div>
-<nav><a class="logo" href="#home">RAHMA<span>.</span></a><button class="menu" id="menu" aria-label="Toggle menu">☰</button><div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+<nav><a class="logo" href="#home">RAHMA<span>.</span></a><button class="menu" id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button><div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
 <main>
 <section class="hero wrap" id="home">
  <div class="reveal left">
-  <div class="availability"><i></i> Open to Junior Data Analyst / BI opportunities</div>
+  <div class="availability"><i></i> PL-300 Certified · Open to Data Analyst / BI roles</div>
   <h1><span class="gradient-text">Rahma</span><span>Abdelkhalek</span><span>Eid.</span></h1>
-  <p class="role">Junior Data Analyst <span style="color:var(--pink)">|</span> SQL · Power BI · Excel · Python</p>
-  <p class="hero-copy">I turn raw data into clear insights and decision-support dashboards. With a Business Information Systems background and hands-on work across manufacturing, e-commerce, sales and real estate datasets, I focus on data quality, analysis and meaningful reporting.</p>
-  <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn secondary" href="mailto:rahmaeid326@gmail.com">Let’s connect ↗</a></div>
+  <p class="role">Data Analyst <span style="color:var(--pink)">|</span> Business Intelligence</p>
+  <p class="hero-copy">Microsoft Certified Power BI Data Analyst (PL-300) turning messy operational data into dashboards managers can act on—across SQL, Power BI, Python, and Excel for manufacturing, e-commerce, and banking.</p>
+  <div class="actions"><a class="btn primary" href="#projects">View Projects ↗</a><a class="btn secondary" href="https://drive.google.com/file/d/1iIdRTzIX2ZDoTp2YaLbYSkR1S29tAlZV/view?usp=drive_link" target="_blank" rel="noopener">Download CV ↗</a><a class="btn secondary" href="#contact">Contact Me</a></div>
+  <div class="hero-links"><a href="https://linkedin.com/in/rahma-abd-elkhalek" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/rahmaeid" target="_blank" rel="noopener">GitHub ↗</a></div>
  </div>
  <div class="hero-visual reveal right"><div class="orb"></div><div class="orbit"></div>
-  <div class="profile-card"><div class="profile-top"><img class="avatar" src="rahma-profile.webp" alt="Rahma Abdelkhalek Eid" width="960" height="1280" fetchpriority="high"><div><h3>Rahma Eid</h3><p>Junior Data Analyst</p><p style="color:#b99a68;margin-top:7px">Alexandria, Egypt</p></div></div>
-<div class="card-foot"><span>Curious by nature</span><b>Insight-driven ↗</b></div>
+  <div class="profile-card"><div class="profile-top"><img class="avatar" src="rahma-profile.webp" alt="Rahma Abdelkhalek Eid" width="960" height="1280" fetchpriority="high"><div><h3>Rahma Abdelkhalek Eid</h3><p>Data Analyst | Business Intelligence</p><p style="color:#c5a77e;margin-top:7px">Alexandria, Egypt</p></div></div>
+<div class="card-foot"><span>PL-300 Certified</span><b>Decision Support ↗</b></div>
   </div>
  </div>
 </section>
-<div class="marquee"><div class="marquee-track"><span>ARMEXIA</span><span>CHOSE MARKETING</span><span>TRUST COMPANY</span><span>DIGILIANS</span><span>NTI / DEPI</span><span>GOOGLE</span><span>IBM</span><span>HUAWEI</span><span>CIB</span><span>INNOVE EGYPT</span><span>ARMEXIA</span><span>CHOSE MARKETING</span><span>TRUST COMPANY</span><span>DIGILIANS</span><span>NTI / DEPI</span><span>GOOGLE</span><span>IBM</span><span>HUAWEI</span><span>CIB</span><span>INNOVE EGYPT</span></div></div>
-<section class="section wrap" id="about"><div class="reveal"><div class="eyebrow">01 / About me</div><h2 class="section-title">Turning information into<br><span class="gradient-text">better decisions.</span></h2><p class="section-intro">Junior Data Analyst with a Bachelor’s degree in Business Information Systems and practical project experience in SQL, Power BI (DAX, Power Query), Advanced Excel and Python. Skilled in data cleaning and validation, relational data modeling, KPI reporting and dashboard development. Professional background in e-commerce data operations, banking data reconciliation and social media operations. Currently completing a data analysis track under the Digital Egypt Youth Initiative (NTI/DEPI).</p></div></section>
-<section class="section wrap" id="skills"><div class="reveal"><div class="eyebrow">02 / Toolkit</div><h2 class="section-title">Skills & <span class="gradient-text">technologies.</span></h2><p class="section-intro">A practical toolkit across business intelligence, databases, analysis and automation.</p></div>
+<div class="marquee"><div class="marquee-track"><span>MICROSOFT PL-300</span><span>ARMEXIA</span><span>CHOSE MARKETING</span><span>TRUST COMPANY</span><span>DIGILIANS</span><span>NTI / DEPI</span><span>GOOGLE</span><span>IBM</span><span>HUAWEI</span><span>CIB</span><span>INNOVE EGYPT</span><span>MICROSOFT PL-300</span><span>ARMEXIA</span><span>CHOSE MARKETING</span><span>TRUST COMPANY</span><span>DIGILIANS</span><span>NTI / DEPI</span><span>GOOGLE</span><span>IBM</span><span>HUAWEI</span><span>CIB</span><span>INNOVE EGYPT</span></div></div>
+<section class="section wrap" id="about"><div class="reveal"><div class="eyebrow">01 / About me</div><h2 class="section-title">Turning messy data into<br><span class="gradient-text">actionable decisions.</span></h2><p class="section-intro">Data Analyst (PL-300 certified) with a BIS degree and daily hands-on work in SQL, Power BI, Python, and Excel. I take messy operational data—product catalogs, order and payment files, and energy readings—clean it, model it, and turn it into dashboards a manager can act on. Recent work includes an executive sales view over $16M+ in revenue, a manufacturing efficiency analysis that flagged 29 high-priority cases, and a bank expansion decision suite. Currently in e-commerce data operations at Armexia and looking for a Data Analyst or BI role.</p>
+<div class="stats about-stats">
+ <div class="stat"><strong>$16M+</strong><span>Revenue analyzed in executive BI</span></div>
+ <div class="stat"><strong>29</strong><span>Priority cases flagged (88.43K kWh)</span></div>
+ <div class="stat"><strong>PL-300</strong><span>Microsoft Power BI certified</span></div>
+</div></div></section>
+<section class="section wrap" id="skills"><div class="reveal"><div class="eyebrow">02 / Toolkit</div><h2 class="section-title">Skills &amp; <span class="gradient-text">technologies.</span></h2><p class="section-intro">Hands-on tools and analytical practices across business intelligence, databases, operational analytics, and AI-assisted workflows.</p></div>
 <div class="skills-grid">
- <article class="skill-group reveal"><h3>BI & Visualization</h3><div class="skill-track"><div class="skill-fill"></div></div><div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span><span class="chip">Tableau</span><span class="chip">Dashboard Development</span><span class="chip">Data Storytelling</span></div></article>
- <article class="skill-group reveal"><h3>SQL & Databases</h3><div class="skill-track"><div class="skill-fill"></div></div><div class="chips"><span class="chip">SQL Server</span><span class="chip">MySQL</span><span class="chip">Joins</span><span class="chip">CTEs</span><span class="chip">Subqueries</span><span class="chip">Relational Data Modeling</span></div></article>
- <article class="skill-group reveal"><h3>Excel</h3><div class="skill-track"><div class="skill-fill"></div></div><div class="chips"><span class="chip">Advanced Excel</span><span class="chip">Power Query</span><span class="chip">Power Pivot</span><span class="chip">PivotTables</span><span class="chip">VLOOKUP</span></div></article>
- <article class="skill-group reveal"><h3>Programming & Analysis</h3><div class="skill-track"><div class="skill-fill"></div></div><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-learn</span><span class="chip">Web Scraping</span><span class="chip">Data Cleaning & Validation</span><span class="chip">Exploratory Data Analysis</span><span class="chip">KPI Development & Reporting</span><span class="chip">Business Insights</span><span class="chip">Decision Support</span></div></article>
- <article class="skill-group reveal"><h3>Automation & AI</h3><div class="skill-track"><div class="skill-fill"></div></div><div class="chips"><span class="chip">n8n</span><span class="chip">RAG</span><span class="chip">Workflow Automation</span><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">AI-assisted data workflows</span></div></article>
-</div><p class="note reveal">The CV lists skills and tools but does not assign proficiency scores. These animated bars are visual accents, not skill ratings.</p></section>
-<section class="section wrap" id="experience"><div class="reveal"><div class="eyebrow">03 / Experience</div><h2 class="section-title">Where I’ve <span class="gradient-text">contributed.</span></h2><p class="section-intro">Experience spanning product data operations, customer engagement and financial data accuracy.</p></div>
+ <article class="skill-group reveal"><h3>BI &amp; Visualization</h3><hr class="skill-rule"><div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span><span class="chip">Tableau</span><span class="chip">Dashboard Development</span><span class="chip">Data Storytelling</span></div></article>
+ <article class="skill-group reveal"><h3>SQL &amp; Databases</h3><hr class="skill-rule"><div class="chips"><span class="chip">SQL Server</span><span class="chip">MySQL</span><span class="chip">Joins</span><span class="chip">CTEs</span><span class="chip">Subqueries</span><span class="chip">Relational Data Modeling</span></div></article>
+ <article class="skill-group reveal"><h3>Excel</h3><hr class="skill-rule"><div class="chips"><span class="chip">Advanced Excel</span><span class="chip">Power Query</span><span class="chip">Power Pivot</span><span class="chip">PivotTables</span><span class="chip">VLOOKUP</span></div></article>
+ <article class="skill-group reveal"><h3>Programming</h3><hr class="skill-rule"><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-learn</span><span class="chip">Web Scraping</span></div></article>
+ <article class="skill-group reveal"><h3>Data Analysis</h3><hr class="skill-rule"><div class="chips"><span class="chip">Data Cleaning &amp; Validation</span><span class="chip">Exploratory Data Analysis</span><span class="chip">KPI Development &amp; Reporting</span><span class="chip">Business Insights</span><span class="chip">Decision Support</span></div></article>
+ <article class="skill-group reveal"><h3>Automation &amp; AI</h3><hr class="skill-rule"><div class="chips"><span class="chip">n8n</span><span class="chip">RAG</span><span class="chip">Workflow Automation</span><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">AI-Assisted Data Workflows</span></div></article>
+</div></section>
+<section class="section wrap" id="experience"><div class="reveal"><div class="eyebrow">03 / Experience</div><h2 class="section-title">Where I’ve <span class="gradient-text">contributed.</span></h2><p class="section-intro">Practical experience spanning e-commerce data operations, banking collection reconciliation, and structured customer engagement.</p></div>
 <div class="timeline">
- <article class="job reveal left"><div class="job-head"><div><h3>E-commerce Data Operations Assistant</h3><div class="company">Armexia</div></div><span class="date">Oct 2026 – Present</span></div><div class="job-meta">Remote</div><ul><li>Clean, standardize and transfer product data to prepare a new e-commerce platform following migration from the previous Salla-based setup.</li><li>Validate and structure product titles, descriptions, attributes and categories to ensure accuracy and consistency before upload.</li><li>Use ChatGPT and Claude to speed up data cleaning, quality review and content preparation.</li></ul><div class="chips" style="margin-top:15px"><span class="chip">Data Quality</span><span class="chip">E-commerce</span><span class="chip">AI Workflows</span></div></article>
- <article class="job reveal right"><div class="job-head"><div><h3>Social Media & Marketing Specialist</h3><div class="company">CHOSE Marketing</div></div><span class="date">Mar 2026 – Present</span></div><div class="job-meta">Digital marketing agency</div><ul><li>Manage customer engagement on Meta platforms, responding to customer comments and messages.</li><li>Manage automated and customized replies using Ebtekar Bot, adjusting responses by comment or message type, context and customer inquiry.</li></ul><div class="chips" style="margin-top:15px"><span class="chip">Meta Platforms</span><span class="chip">Customer Engagement</span><span class="chip">Ebtekar Bot</span></div></article>
- <article class="job reveal left"><div class="job-head"><div><h3>Data Entry Specialist</h3><div class="company">Trust Company (Banking Collections)</div></div><span class="date">Jun 2025 – Dec 2025</span></div><ul><li>Entered, updated, validated and reconciled customer financial and collection records for banking partners including NBE, Banque Misr, AAIB, ADIB and SAIB.</li><li>Prepared structured Excel reports to monitor collection status and worked with bank representatives to resolve data discrepancies.</li></ul><div class="chips" style="margin-top:15px"><span class="chip">Data Reconciliation</span><span class="chip">Excel Reporting</span><span class="chip">Banking Data</span></div></article>
+ <article class="job reveal left"><div class="job-head"><div><h3>E-commerce Data Operations Assistant</h3><div class="company">Armexia</div></div><span class="date">October 2026 – Present</span></div><div class="job-meta">Remote</div><ul><li>Clean, standardize, and transfer product data to prepare a new e-commerce platform following migration from its previous Salla-based setup.</li><li>Validate and structure product information—titles, descriptions, attributes, and categories—for accuracy and consistency prior to upload.</li><li>Used AI tools (ChatGPT, Claude) to accelerate data cleaning and content drafting, with manual validation of every record before upload.</li></ul><div class="chips" style="margin-top:15px"><span class="chip">Data Cleaning</span><span class="chip">Product Catalogs</span><span class="chip">Data Validation</span><span class="chip">AI Workflows</span></div></article>
+ <article class="job reveal right"><div class="job-head"><div><h3>Social Media &amp; Marketing Specialist</h3><div class="company">CHOSE Marketing</div></div><span class="date">February 2026 – November 2026</span></div><div class="job-meta">Digital marketing agency</div><ul><li>Managed customer engagement on Meta platforms, responding to customer comments and messages.</li><li>Managed automated and customized replies using Ebtekar Bot, tailoring responses by comment or message type, context, and inquiry.</li></ul><div class="chips" style="margin-top:15px"><span class="chip">Meta Platforms</span><span class="chip">Customer Engagement</span><span class="chip">Ebtekar Bot</span></div></article>
+ <article class="job reveal left"><div class="job-head"><div><h3>Data Entry Specialist</h3><div class="company">Trust Company (Banking Collections)</div></div><span class="date">January 2025 – September 2025</span></div><ul><li>Entered, updated, validated, and reconciled customer financial and collection records for banking partners including NBE, Banque Misr, AAIB, ADIB, and SAIB.</li><li>Prepared structured Excel reports to monitor collection status and collaborated with bank representatives to resolve data discrepancies.</li></ul><div class="chips" style="margin-top:15px"><span class="chip">Data Reconciliation</span><span class="chip">Excel Reporting</span><span class="chip">Banking Data</span></div></article>
 </div></section>
-<section class="section wrap" id="projects"><div class="reveal"><div class="eyebrow">04 / Selected work</div><h2 class="section-title">Projects & <span class="gradient-text">case studies.</span></h2><p class="section-intro">Analytics projects built around real-world business questions, operational performance and decision support.</p></div>
-<div class="projects">
- <article class="project reveal"><div class="emoji">🏭</div><h3>Manufacturing Efficiency Analytics & Decision Support</h3><p>Team capstone (4 members), Digilians. Analyzed energy, production, machine, shift and operational data against expected consumption. Identified 29 Immediate Investigation opportunities and 88.43K kWh excess energy; Immediate-Priority contexts accounted for ~54% of excess energy. Built Power BI views to prioritize investigation.</p><div class="chips"><span class="chip">SQL Server</span><span class="chip">Power Query</span><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Python</span><span class="chip">Scikit-learn</span></div></article>
- <article class="project reveal"><div class="emoji">📈</div><h3>Executive Sales & Customer Insights Dashboard</h3><p>Built an executive dashboard analyzing $16M+ in revenue, order metrics and customer distribution across regions. Developed the data model and DAX measures for KPIs, time intelligence and customer segmentation.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span></div></article>
- <article class="project reveal"><div class="emoji">🛒</div><h3>Olist Brazilian E-Commerce Analysis & Dashboard</h3><p>Analyzed revenue, orders, customer behavior, product performance and fulfillment metrics. Delivered a multi-page dashboard using decomposition trees, key influencers and geographic analysis.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span></div></article>
- <article class="project reveal"><div class="emoji">🏘️</div><h3>Dubizzle Real Estate Rental Market Analysis</h3><p>Cleaned Egyptian rental listing data and built an interactive dashboard with maps and dynamic slicers to analyze price, area, bedrooms and furnishing by location.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">Data Modeling</span></div></article>
- <article class="project reveal"><div class="emoji">📚</div><h3>Books Market Analysis & Web Scraping Pipeline</h3><p>Built an end-to-end pipeline to scrape, clean and transform book-market data, then visualized pricing, stock availability and rating distributions in Power BI.</p><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Power BI</span></div></article>
- <article class="project reveal"><div class="emoji">🗄️</div><h3>Retail & Financial Database Management System</h3><p>Designed relational schemas with primary and foreign keys and wrote SQL using CTEs and subqueries for transformation, aggregation and reporting.</p><div class="chips"><span class="chip">SQL Server</span><span class="chip">MySQL</span></div></article>
-</div></section>
-<section class="section wrap" id="education"><div class="reveal"><div class="eyebrow">05 / Education & growth</div><h2 class="section-title">Learning with <span class="gradient-text">purpose.</span></h2></div>
-<div class="edu-grid">
- <article class="edu-card reveal left"><div class="year">2021 – 2025</div><h3>Bachelor of Business Information Systems (BIS)</h3><p>Academy of Management and Accounting</p><p><b style="color:#b99a68">Graduation project:</b> Land Investment Decision Support — an interactive scenario and sensitivity analysis tool helping real estate developers choose optimal land use (residential, commercial, administrative) under volatile Egyptian market conditions. Team of 4.</p></article>
- <article class="edu-card reveal right"><div class="year">May 2026 – Sep 2026</div><h3>Professional Data Analyst Program</h3><p>Digilians</p><p>Training in SQL, Power BI, Excel, Python, n8n and RAG.</p><div class="year" style="margin-top:17px">Nov 2026 – Present</div><h3 style="margin-top:6px">Data Analysis Skills for the Freelance Professional</h3><p>NTI / DEPI · Digital Egypt Youth Initiative, Creativa Innovation Hub, Alexandria</p><p>90 hours technical training and 30 hours freelance practice.</p></article>
+<section class="section wrap" id="projects"><div class="reveal"><div class="eyebrow">04 / Selected work</div><h2 class="section-title">Projects &amp; <span class="gradient-text">case studies.</span></h2><p class="section-intro">Eight portfolio projects organized by business impact—spanning manufacturing efficiency, banking analytics, executive BI, and SQL data pipelines.</p></div>
+<article class="project project-featured reveal">
+ <a class="project-media" href="https://github.com/rahmaeid/Manufacturing_Efficiency_Project" target="_blank" rel="noopener" aria-label="View Manufacturing Efficiency Analytics Power BI dashboard repository">
+  <img src="https://raw.githubusercontent.com/rahmaeid/Manufacturing_Efficiency_Project/main/screenshots/dashboard_01.png.PNG" alt="Manufacturing Efficiency Analytics Power BI Executive Overview dashboard showing 29 Immediate Investigations and 88.43K kWh excess energy" loading="lazy">
+ </a>
+ <div class="project-featured-body">
+  <span class="project-kicker">Featured Capstone · Team of 4 · Digilians</span>
+  <h3>Manufacturing Efficiency Analytics &amp; Decision Support</h3>
+  <p>Analyzed energy, production, machine, shift, and operational data against expected consumption to uncover recurring efficiency gaps. Built Power BI decision-support views so managers can prioritize which cases to investigate first.</p>
+  <div class="project-metrics">
+   <div class="project-metric"><strong>29</strong><span>Immediate Cases</span></div>
+   <div class="project-metric"><strong>88.43K</strong><span>Excess kWh</span></div>
+   <div class="project-metric"><strong>~54%</strong><span>High-Priority Share</span></div>
+  </div>
+  <div class="chips"><span class="chip">SQL Server</span><span class="chip">Power Query</span><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Python</span><span class="chip">Scikit-learn</span></div>
+  <a class="project-link" href="https://github.com/rahmaeid/Manufacturing_Efficiency_Project" target="_blank" rel="noopener">View Repository ↗</a>
+ </div>
+</article>
+<div class="projects-2">
+ <article class="project reveal"><span class="project-kicker">Banking Analytics · Team Project · NTI / DEPI</span><h3>Where Should the Bank Expand Next: Decision Intelligence Suite</h3><p>Cleaned the Berka banking dataset in Python and built a district scoring model to evaluate regional expansion. Delivered one integrated decision suite—an Excel executive overview, a Power BI credit-risk warning view, and a Tableau geographic expansion view—recommending districts to enter and flagging areas to avoid.</p><div class="chips"><span class="chip">Python</span><span class="chip">Excel</span><span class="chip">Power BI</span><span class="chip">Tableau</span></div></article>
+ <article class="project reveal"><span class="project-kicker">Banking Analytics · NTI / DEPI</span><h3>Credit Card Fraud Detection &amp; Banking Fraud Analytics</h3><p>Explored credit card transaction patterns to uncover indicators of suspicious activity. Handled severe class imbalance with SMOTE, then trained and evaluated multiple machine learning models to detect fraudulent transactions.</p><div class="chips"><span class="chip">Python</span><span class="chip">Machine Learning</span><span class="chip">SMOTE</span></div></article>
 </div>
-<h3 class="reveal" style="font:700 1rem Syne;margin:32px 0 14px">Certificates & additional programs</h3>
+<div class="projects-2">
+ <article class="project reveal"><span class="project-kicker">Executive BI</span><h3>Executive Sales &amp; Customer Insights Dashboard</h3><p>Built an executive Power BI dashboard analyzing more than $16M in revenue, order performance, and regional customer distribution. Developed the underlying data model and DAX measures for KPIs, time intelligence, and customer segmentation.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span></div></article>
+ <article class="project reveal"><span class="project-kicker">E-Commerce BI</span><h3>Olist Brazilian E-Commerce Analysis &amp; Dashboard</h3><p>Analyzed revenue, orders, customer behavior, product performance, and fulfillment metrics. Delivered a multi-page interactive dashboard using decomposition trees, key influencers, and geographic analysis.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Power Query</span></div></article>
+</div>
+<div class="projects">
+ <article class="project reveal"><span class="project-kicker">Market Analysis</span><h3>Dubizzle Real Estate Rental Market Analysis</h3><p>Cleaned Egyptian rental listing data and built an interactive Power BI dashboard with maps and dynamic slicers analyzing price, area, bedrooms, and furnishing by location.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">Data Modeling</span></div></article>
+ <article class="project reveal"><span class="project-kicker">Data Pipeline</span><h3>Books Market Analysis &amp; Web Scraping Pipeline</h3><p>Built an end-to-end Python pipeline to scrape, clean, and transform book-market data, then visualized pricing, stock availability, and rating distributions in Power BI.</p><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Power BI</span></div></article>
+ <article class="project reveal"><span class="project-kicker">Database Design</span><h3>Retail &amp; Financial Database Management System</h3><p>Designed relational schemas with primary and foreign keys and wrote SQL using CTEs and subqueries for transformation, aggregation, and business reporting.</p><div class="chips"><span class="chip">SQL Server</span><span class="chip">MySQL</span></div></article>
+</div></section>
+<section class="section wrap" id="education"><div class="reveal"><div class="eyebrow">05 / Education &amp; credentials</div><h2 class="section-title">Learning with <span class="gradient-text">purpose.</span></h2></div>
+<article class="credential-banner reveal">
+ <div>
+  <span class="project-kicker">Featured Certification · Online Verifiable</span>
+  <h3>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</h3>
+  <p>Microsoft · Issued November 25, 2026 · Expires November 26, 2027</p>
+ </div>
+ <div class="credential-meta">
+  <span class="credential-badge">Active · PL-300</span>
+  <span class="credential-id">ID: 905B65DA66060F20</span>
+ </div>
+</article>
+<div class="edu-grid">
+ <article class="edu-card reveal left"><div class="year">2021 – 2025</div><h3>Bachelor of Business Information Systems (BIS)</h3><p>Academy of Management and Accounting</p><p><b style="color:#c5a77e">Graduation project (team of 4):</b> Land Investment Decision Support — an interactive scenario and sensitivity analysis tool helping real estate developers decide optimal land use (residential, commercial, administrative) under volatile Egyptian market conditions.</p></article>
+ <article class="edu-card reveal right"><div class="year">November 2026 – Present</div><h3>Data Analysis Skills for the Freelance Professional</h3><p>NTI / DEPI · Digital Egypt Youth Initiative, Creativa Innovation Hub, Alexandria</p><p>90 hours technical training and 30 hours freelance practice.</p><div class="year" style="margin-top:18px">May – September 2026</div><h3 style="margin-top:6px">Professional Data Analyst Program</h3><p>Digilians — Military Academy</p><p>Training in SQL, Power BI, Excel, Python, n8n, and RAG.</p></article>
+</div>
+<h3 class="subhead reveal">Certificates</h3>
 <div class="cert-list reveal">
  <div class="cert">Google Data Analytics Professional Certificate · Google (Jul 2026)</div><div class="cert">Introduction to Data Analysis Using Python · Google (Jul 2026)</div>
  <div class="cert">Python Project for Data Science; Introduction to Data Analytics · IBM (Aug 2026)</div><div class="cert">Python Programming Basics; Artificial Intelligence Fundamentals · Huawei Talent (Aug 2026)</div>
- <div class="cert">Future Employee for the Digital Era · CIB (Mar 2025)</div><div class="cert">Innovation Trainee · Innove Egypt Program (Jan – Feb 2025)</div>
 </div>
-<h3 class="reveal" style="font:700 1rem Syne;margin:36px 0 0">Languages</h3><div class="lang-list reveal"><div class="lang">Arabic <b>Native</b></div><div class="lang">English <b>Proficient</b></div><div class="lang">German <b>Basic</b></div></div>
+<h3 class="subhead reveal">Additional Programs</h3>
+<div class="cert-list reveal">
+ <div class="cert">Future Employee for the Digital Era · Commercial International Bank (CIB) (Mar 2025)</div><div class="cert">Innovation Trainee · Innove Egypt Program (Jan – Feb 2025)</div>
+</div>
+<h3 class="subhead reveal">Languages</h3><div class="lang-list reveal"><div class="lang">Arabic <b>Native</b></div><div class="lang">English <b>Proficient</b></div><div class="lang">German <b>Basic</b></div></div>
 </section>
-<section class="section wrap" id="contact"><div class="reveal"><div class="eyebrow">06 / Contact</div><h2 class="section-title">Let’s make data <span class="gradient-text">matter.</span></h2><p class="section-intro">Interested in a Junior Data Analyst or Business Intelligence opportunity? I’d be happy to connect.</p></div>
+<section class="section wrap" id="contact"><div class="reveal"><div class="eyebrow">06 / Contact</div><h2 class="section-title">Let’s make data <span class="gradient-text">matter.</span></h2><p class="section-intro">Looking for a Data Analyst or Business Intelligence specialist who turns operational data into clear decisions? I’d be happy to connect.</p></div>
 <div class="contact-grid"><div class="contact-cards">
  <div class="contact-card reveal left"><div class="icon">✉</div><small>Email</small><a href="mailto:rahmaeid326@gmail.com">rahmaeid326@gmail.com</a></div>
  <div class="contact-card reveal right"><div class="icon">☎</div><small>Phone</small><a href="tel:+201227845158">+20 122 784 5158</a></div>
  <div class="contact-card reveal left"><div class="icon">⌖</div><small>Location</small><strong>Alexandria, Egypt</strong></div>
- <div class="contact-card reveal right"><div class="icon">✦</div><small>Availability</small><strong>Junior Data Analyst / BI roles</strong></div>
+ <div class="contact-card reveal right"><div class="icon">✦</div><small>Availability</small><strong>Data Analyst / BI roles</strong></div>
  <div class="contact-card reveal left"><div class="icon">in</div><small>LinkedIn</small><a href="https://linkedin.com/in/rahma-abd-elkhalek" target="_blank" rel="noopener">linkedin.com/in/rahma-abd-elkhalek ↗</a></div>
  <div class="contact-card reveal right"><div class="icon">⌘</div><small>GitHub</small><a href="https://github.com/rahmaeid" target="_blank" rel="noopener">github.com/rahmaeid ↗</a></div>
 </div><div class="contact-art reveal"><div class="ripple"></div><div class="ripple"></div><div class="ripple"></div><div class="pulse-core">RE</div></div></div></section>
 </main>
-<footer><div class="wrap">© <span id="year"></span> Rahma Abdelkhalek Eid · Built with curiosity, data & a little creativity.</div></footer>
+<footer><div class="wrap">© <span id="year"></span> Rahma Abdelkhalek Eid · Data Analyst &amp; Business Intelligence</div></footer>
 <script>
 const loader=document.getElementById('loader');window.addEventListener('load',()=>setTimeout(()=>loader.classList.add('done'),2000));
-const menu=document.getElementById('menu'),links=document.getElementById('navlinks');menu.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');menu.addEventListener('click',()=>{const isOpen=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(isOpen))});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
 document.getElementById('year').textContent=new Date().getFullYear();
 const dot=document.getElementById('dot'),ring=document.getElementById('ring');let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;
-if(matchMedia('(pointer:fine)').matches){addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px'});function cursorLoop(){rx+=(mx-rx)*.15;ry+=(my-ry)*.15;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(cursorLoop)}cursorLoop();document.querySelectorAll('a,button,.chip,.project').forEach(el=>{el.addEventListener('mouseenter',()=>ring.classList.add('hover'));el.addEventListener('mouseleave',()=>ring.classList.remove('hover'))})}
-const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal,.skill-group').forEach(el=>revealObserver.observe(el));
+if(matchMedia('(pointer:fine)').matches){addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px'});function cursorLoop(){rx+=(mx-rx)*.15;ry+=(my-ry)*.15;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(cursorLoop)}cursorLoop();document.querySelectorAll('a,button,.chip,.project,.credential-banner').forEach(el=>{el.addEventListener('mouseenter',()=>ring.classList.add('hover'));el.addEventListener('mouseleave',()=>ring.classList.remove('hover'))})}
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal,.skill-group').forEach(el=>revealObserver.observe(el));
 const canvas=document.getElementById('particles'),ctx=canvas.getContext('2d');let w,h,points=[];const colors=['118,87,68','165,111,88','194,154,105','210,190,166'];
 function resize(){w=canvas.width=innerWidth;h=canvas.height=innerHeight;const count=Math.min(95,Math.floor(w*h/14500));points=Array.from({length:count},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.34,vy:(Math.random()-.5)*.34,r:Math.random()*1.6+.5,c:colors[Math.floor(Math.random()*colors.length)]}))}addEventListener('resize',resize);resize();
 function draw(){ctx.clearRect(0,0,w,h);for(let i=0;i<points.length;i++){let p=points[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=`rgba(${p.c},.7)`;ctx.fill();for(let j=i+1;j<points.length;j++){let q=points[j],dx=p.x-q.x,dy=p.y-q.y,d=Math.hypot(dx,dy);if(d<125){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle=`rgba(${p.c},${(1-d/125)*.16})`;ctx.lineWidth=.7;ctx.stroke()}}}requestAnimationFrame(draw)}draw();
